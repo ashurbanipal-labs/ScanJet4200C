@@ -11,5 +11,7 @@ HP driver behavior. In particular, USB commands, register values, timing,
 and calibration behavior are represented in the project-authored source.
 The repository is an independent project, not an HP product.
 
-The GNU General Public License applies to the project-authored source. It
+The MIT License applies to project-authored source and documentation. It
 does not grant rights to third-party works that are not included here.
+Dependency licenses continue to apply. Earlier releases retain their original
+license notices; this change applies to the current project-authored revision.

@@ -73,7 +73,10 @@ ctest --test-dir build-driver --output-on-failure
 
 ## Licensing and provenance
 
-The original C implementation in this repository is licensed under
-GPL-3.0-or-later; see [LICENSE](LICENSE). Historical HP software and
+The project-authored C implementation and documentation in this repository are
+licensed under the [MIT License](LICENSE), **AS IS, WITHOUT WARRANTY OF ANY
+KIND**, including implied warranties of merchantability, fitness for a particular
+purpose and noninfringement. The license also disclaims author and copyright
+holder liability. Historical HP software and
 third-party datasheets are deliberately absent. The HP name identifies
 compatible hardware only. See [NOTICE.md](NOTICE.md) for distribution scope.
